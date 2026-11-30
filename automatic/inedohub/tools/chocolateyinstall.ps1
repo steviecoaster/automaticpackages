@@ -15,7 +15,7 @@ $zipArgs = @{
   PackageName   = $env:ChocolateyPackageName
   Url           = $url
   UnzipLocation = $unzipLocation
-  Checksum      = '6C25A8526DF53940B32FA6DEAB006760ED7889322ACFA1EB39E6B190D8F98EA1'
+  Checksum      = 'CCC7242BAFCCB376366BEC608134EE472EC58B13EC9DFDEFE41567C347A09079'
   ChecksumType  = 'SHA256'
 }
 
