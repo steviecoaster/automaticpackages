@@ -1,6 +1,6 @@
 ﻿$ErrorActionPreference = 'Stop'
 $toolsDir = Split-Path -Parent $MyInvocation.MyCommand.Definition
-$url64 = 'https://github.com/Devolutions/jiffshot/releases/download/v0.9.0/Devolutions.Jiffshot-windows-x64-0.9.0.msi'
+$url64 = 'https://github.com/Devolutions/jiffshot/releases/download/v0.10.0/Devolutions.Jiffshot-windows-x64-0.10.0.msi'
 $fileName = SPlit-Path -leaf $url64
 $file = Join-Path $toolsDir -ChildPath $fileName
  
@@ -9,7 +9,7 @@ $downloadArgs = @{
     packageName = $env:ChocolateyPackageName
     FileFullPath = $file
     url64bit = $url64
-    checksum64 = 'db805e349f4435cc25b29603ebc21d47b3356685e089b94e910a762b51c1b76e'
+    checksum64 = 'c1dbe6360a4c474fb65cda48eeefff11cd63100770983de7cb5230b02d0ed2f9'
     checksumType64 = 'SHA256'
 }
 
